@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Posicionamentos DIV</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    .caixa {
+      width: 150px;
+      height: 80px;
+      color: white;
+      text-align: center;
+      line-height: 80px;
+      margin: 10px;
+    }
+
+    /* Tipos de posicionamento */
+    .static {
+      background: steelblue;
+      position: static;
+    }
+
+    .relative {
+      background: seagreen;
+      position: relative;
+      left: 20px;
+      top: 10px;
+    }
+
+    .absolute {
+      background: tomato;
+      position: absolute;
+      top: 250px;
+      left: 200px;
+    }
+
+    .fixed {
+      background: darkorange;
+      position: fixed;
+      top: 10px;
+      right: 10px;
+    }
+
+    .sticky {
+      background: purple;
+      position: sticky;
+      top: 0;
+    }
+
+    .container {
+      border: 1px dashed gray;
+      padding: 20px;
+      margin-top: 40px;
+      height: 400px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Exemplos de posicionamento com DIV</h1>
+
+  <div class="caixa static">Static</div>
+  <div class="caixa relative">Relative</div>
+
+  <div class="container">
+    <p>Container para testar Absolute e Sticky</p>
+    <div class="caixa absolute">Absolute</div>
+    <div class="caixa sticky">Sticky</div>
+  </div>
+
+  <div class="caixa fixed">Fixed</div>
+</body>
+</html>
